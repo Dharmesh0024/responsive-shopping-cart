@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Planto - Breath Natural</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="header-image">
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container-fluid px-lg-5 py-2">
+      
+      <!-- Brand -->
+      <a class="navbar-brand fw-bold logo text-white" href="#">Planto.</a>
+
+      <!-- Toggler for mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <!-- Centered nav links -->
+        <ul class="navbar-nav mx-auto custom-nav-links">
+          <li class="nav-item"><a class="nav-link active text-white" href="#hero-section">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white-50" href="#products-section">Plant Type's</a></li>
+          <li class="nav-item"><a class="nav-link text-white-50" href="#top-selling">Top Selling</a></li>
+          <li class="nav-item"><a class="nav-link text-white-50" href="#review-section">Contact</a></li>
+        </ul>
+
+        <!-- Right icons -->
+        <div class="d-flex align-items-center gap-3 mx-4">
+          <a href="#" class="text-white mx-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+              <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+            </svg>
+          </a>
+
+          <!-- Cart -->
+          <div style="position: relative; display: inline-block;">
+            <button class="cart-btn text-white mx-2" onclick="toggleCart()" style="background:none; border:none; cursor:pointer;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-bag" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 
+                         2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 
+                         1-1 1H3a1 1 0 0 1-1-1V5z"/>
+              </svg>
+            </button>
+
+            <!-- Cart Dropdown -->
+            <div id="cartDropdown" class="cart-dropdown">
+              <button class="cart-close-btn" onclick="closeCart()">&times;</button>
+              <p>Your cart is empty</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <div id="hero-section" class="container-fluid hero-container pt-5">
+    <div class="hero-section position-relative">
+      <div class="row align-items-center justify-content-center">
+
+        <!-- Hero Text -->
+        <div class="col-12 col-lg-5 offset-lg-1 hero-content text-center text-lg-start p-4 p-lg-0">
+          <h1 class="display-3 fw-bold mb-4 hero-title mt-5">Breath Natural</h1>
+          <p class="mb-4 hero-description">
+            "Experience Breath Natural – eco-conscious, refreshing, and sustainable, inspiring a healthy lifestyle with nature’s touch in every modern design."
+          </p>
+          <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start mb-5 gap-3">
+            <button class="btn custom-btn">Explore</button>
+            <a href="#" class="text-white-50 live-demo-link d-flex align-items-center gap-1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="30" height="80" fill="currentColor" class="bi bi-play-circle-fill" viewBox="0 0 16 16">
+                <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM6.79 5.093A.5.5 0 0 0 6 5.5v5a.5.5 0 0 0 .79.407l3.5-2.5a.5.5 0 0 0 0-.814l-3.5-2.5z"/>
+              </svg>
+              Live Demo...
+            </a>
+          </div>
+
+          <!-- Review Card -->
+          <div class="review-card custom-glass-card p-3 rounded-4 mx-lg-0">
+            <div class="d-flex align-items-center mb-2">
+              <div class="review-avatar me-3"></div>
+              <div>
+                <h6 class="mb-0 text-white fw-bold">Alina Patel</h6>
+                <div class="text-warning small">★★★★★</div>
+              </div>
+            </div>
+            <p class="small text-white-75 mb-0">
+              "I love Breath Natural! It feels refreshing, sustainable, and elegant – truly connects me with nature while enhancing my living space."
+            </p>
+          </div>
+        </div>
+
+        <!-- Hero Product -->
+        <div class="col-12 col-lg-4 hero-product-col p-5 p-lg-0">
+          <div class="hero-product-card custom-glass-card p-4 rounded-4 position-relative mx-auto text-center">
+            <div class="product-image-container">
+              <img src="image/plant1.svg" alt="Trendy House Plant" class="product-image w-100 h-100">
+            </div>
+            <div class="pt-5">
+              <p class="small mb-1 fw-bold HeroProducttitle">Trendy House Plant</p>
+              <h4 class="text-white mb-3">Calathea Plant</h4>
+              <button class="btn custom-btn">Explore</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Products Section -->
+  <section id="products-section" class="products-section px-lg-5">
+    <div class="selling-hero-title">
+      <h2>Our Trendy Plants</h2>
+      <div class="selling-hero-decor"></div>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+
+      <!-- Product 1 -->
+      <div class="col-12 col-md-10 col-lg-8 my-5">
+        <div class="product-item-card custom-glass-card p-4 d-flex flex-column flex-md-row align-items-center position-relative">
+          
+          <!-- Product Image -->
+          <div class="product-thumb flex-shrink-0 me-md-4 mb-3 mb-md-0 top-overlap">
+            <img src="image/plant2.svg" alt="For Small Desk AI Plant" class="product-natural-image">
+          </div>
+        
+          <!-- Product Details -->
+          <div class="product-details flex-grow-1 text-center text-md-start">
+            <h5 class="fw-bold mb-2 products-section-title">For Small Desk AI Plant</h5>
+            <p class="small mb-3 products-section-desc">
+              Striking Foliage plants captivate with bold leaf patterns, vibrant textures, and unique colors. Perfect for indoor decor, they thrive with minimal care, purify air, and create an eye-catching natural statement.
+            </p>
+            <h4 class="mb-3 products-section-price">₹ 600/-</h4>
+            <div class="d-flex justify-content-center justify-content-md-start gap-2">
+              <button class="btn btn-sm custom-btn">Buy Now</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-12 col-md-10 col-lg-8 mb-5">
+        <div class="product-item-card reverse custom-glass-card p-4 d-flex flex-column flex-md-row align-items-center position-relative">
+          
+          <!-- Product Details -->
+          <div class="product-details2 flex-grow-1 text-center text-md-start order-1 order-md-0">
+            <h5 class="fw-bold mb-2 products-section-title">For Small Desk AI Plant</h5>
+            <p class="small mb-3 products-section-desc">
+              Aloe Vera, a hardy succulent with thick, fleshy leaves, is celebrated for its healing gel. Low-maintenance and drought-tolerant, it purifies air and adds a refreshing, green touch to any space.
+            </p>
+            <h4 class="mb-3 products-section-price">₹ 300/-</h4>
+            <div class="d-flex justify-content-center justify-content-md-start gap-2">
+              <button class="btn btn-sm custom-btn">Buy Now</button>
+            </div>
+          </div>
+      
+          <!-- Product Image -->
+          <div class="product-thumb flex-shrink-0 ms-md-4 mb-3 mb-md-0 top-overlap">
+            <img src="image/plant3.png" alt="For Small Desk AI Plant" class="product-natural-image2">
+          </div>
+      
+        </div>
+      </div>  
+
+    </div>
+  </section>
+
+</div>
+
+<!-- -----------------------------------------  Top Selling Section ----------------------------------------- -->
+
+<div id="top-selling" class="container-top">
+
+  <div class="selling-hero-title">
+    <h2>Our Top Selling</h2>
+    <div class="selling-hero-decor"></div>
+  </div>
+
+  <div class="card-grid">
+
+    <!-- Plant Card 1 -->
+    <div class="plant-card" 
+         data-name="Blue Torch Cactus" 
+         data-price="359" 
+         data-img="image/selling1.svg" 
+         data-desc="Blue Torch Cactus, with its striking bluish-green columns and golden spines, thrives in bright light, requires minimal care, and brings a bold, exotic desert charm to modern indoor or outdoor spaces.">
+      <div class="plant-image-wrap">
+        <img src="image/selling1.svg" alt="Blue Torch Cactus">
+      </div>
+      <div class="plant-title">Blue Torch Cactus</div>
+      <div class="plant-desc">Unique blue-green spiky beauty, easy-care desert plant.</div>
+      <div class="plant-footer">
+        <div class="price">₹ 359/-</div>
+        <button class="icon-btn" onclick="openPlantPopup(this)">🛒</button>
+      </div>
+    </div>
+
+    <!-- Plant Card 2 -->
+    <div class="plant-card" 
+         data-name="Eileen" 
+         data-price="499" 
+         data-img="image/selling2.svg" 
+         data-desc="Eileen is a graceful, vibrant plant variety admired for its lush green foliage and enduring charm. Easy to care for, it brightens interiors, purifies air, and adds refreshing natural elegance.">
+      <div class="plant-image-wrap">
+        <img src="image/selling2.svg" alt="Eileen">
+      </div>
+      <div class="plant-title">Eileen</div>
+      <div class="plant-desc">Elegant, graceful plant adding beauty and charm to any space.</div>
+      <div class="plant-footer">
+        <div class="price">₹ 499/-</div>
+        <button class="icon-btn" onclick="openPlantPopup(this)">🛒</button>
+      </div>
+    </div>
+
+    <!-- Plant Card 3 -->
+    <div class="plant-card" 
+         data-name="Striking Foliage" 
+         data-price="600" 
+         data-img="image/selling3.svg" 
+         data-desc="Striking Foliage plants captivate with bold leaf patterns, vibrant textures, and unique colors. Perfect for indoor decor, they thrive with minimal care, purify air, and create an eye-catching natural statement.">
+      <div class="plant-image-wrap">
+        <img src="image/selling3.svg" alt="Striking Foliage">
+      </div>
+      <div class="plant-title">Striking Foliage</div>
+      <div class="plant-desc">Bold, vibrant leaves bringing freshness and natural elegance.</div>
+      <div class="plant-footer">
+        <div class="price">₹ 600/-</div>
+        <button class="icon-btn" onclick="openPlantPopup(this)">🛒</button>
+      </div>
+    </div>
+
+    <!-- Plant Card 4 -->
+    <div class="plant-card" 
+         data-name="Monstera" 
+         data-price="800" 
+         data-img="image/selling4.svg" 
+         data-desc="Monstera, known as the Swiss Cheese Plant, features large glossy leaves with natural splits. Easy to grow indoors, it purifies air and adds a bold tropical vibe to any space.">
+      <div class="plant-image-wrap">
+        <img src="image/selling4.svg" alt="Monstera">
+      </div>
+      <div class="plant-title">Monstera</div>
+      <div class="plant-desc">Iconic tropical plant with large, unique leaves, easy-care beauty.</div>
+      <div class="plant-footer">
+        <div class="price">₹ 800/-</div>
+        <button class="icon-btn" onclick="openPlantPopup(this)">🛒</button>
+      </div>
+    </div>
+
+    <!-- Plant Card 5 -->
+    <div class="plant-card" 
+         data-name="Ravenala" 
+         data-price="950" 
+         data-img="image/selling5.svg" 
+         data-desc="Ravenala, also called the Traveler’s Palm, showcases grand, fan-shaped leaves that resemble a hand-held fan. A tropical beauty, it thrives in sunlight, adds exotic charm, and creates a dramatic landscape accent.">
+      <div class="plant-image-wrap">
+        <img src="image/selling5.svg" alt="Ravenala">
+      </div>
+      <div class="plant-title">Ravenala</div>
+      <div class="plant-desc">Majestic traveler’s palm with striking fan-shaped leaves, tropical elegance.</div>
+      <div class="plant-footer">
+        <div class="price">₹ 950/-</div>
+        <button class="icon-btn" onclick="openPlantPopup(this)">🛒</button>
+      </div>
+    </div>
+
+    <!-- Plant Card 6 -->
+    <div class="plant-card" 
+         data-name="Aloe Vera" 
+         data-price="300" 
+         data-img="image/selling6.svg" 
+         data-desc="Aloe Vera, a hardy succulent with thick, fleshy leaves, is celebrated for its healing gel. Low-maintenance and drought-tolerant, it purifies air and adds a refreshing, green touch to any space.">
+      <div class="plant-image-wrap">
+        <img src="image/selling6.svg" alt="Aloe Vera">
+      </div>
+      <div class="plant-title">Aloe Vera</div>
+      <div class="plant-desc">Succulent plant with healing properties, easy-care and refreshing greenery.</div>
+      <div class="plant-footer">
+        <div class="price">₹ 300/-</div>
+        <button class="icon-btn" onclick="openPlantPopup(this)">🛒</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Popup -->
+<div id="plantPopup" class="popup-overlay">
+  <div class="popup-content">
+    <img id="popupImage" src="" alt="Plant Image">
+    <h3 id="popupName"></h3>
+    <p id="popupDesc"></p>
+    <div class="popup-price" id="popupPrice"></div>
+    <div class="popup-qty-container">
+      <label class="qty">Quantity:</label>
+      <input type="number" id="popupQty" value="1" min="1">
+    </div>
+    <div class="popup-buttons">
+      <button class="btn btn-sm custom-icon-btn" onclick="addToCart()">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag" viewBox="0 0 16 16">
+          <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+        </svg>
+      </button>
+      <button class="close-btn" onclick="closePlantPopup()">Close</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- -----------------------------------------  Customer Review Section  ----------------------------------------- -->
+
+<section id="review-section" class="review-section">
+  <div class="container-fliud">
+    <div class="container-top">
+
+      <!-- Section Title -->
+      <div class="text-center mb-5">
+        <div class="selling-hero-title">
+          <h2>Customer Review</h2>
+          <div class="selling-hero-decor"></div>
+        </div>
+      </div>
+
+      <!-- Review Cards -->
+      <div class="row justify-content-center">
+
+        <!-- Review Card 1 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="review-card">
+            <div class="d-flex align-items-center mb-3">
+              <img src="image/review1.svg" alt="Maxn Raval" class="review-avatar rounded-circle me-3">
+              <div>
+                <h5 class="mb-0 Review-card-title">Maxn Raval</h5>
+                <div class="star-rating">
+                  <div class="text-warning small">★★★★★</div>
+                </div>
+              </div>
+            </div>
+            <p class="Review-card-desc">
+              Breath Natural products are amazing – eco-conscious, stylish, and pure. They create a fresh environment, supporting my family’s health and happiness.
+            </p>
+          </div>
+        </div>
+
+        <!-- Review Card 2 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="review-card">
+            <div class="d-flex align-items-center mb-3">
+              <img src="image/review2.svg" alt="venely k" class="review-avatar rounded-circle me-3">
+              <div>
+                <h5 class="mb-0 Review-card-title">venely k</h5>
+                <div class="star-rating">
+                  <div class="text-warning small">★★★★★</div>
+                </div>
+              </div>
+            </div>
+            <p class="Review-card-desc">
+              Breath Natural gives my space pure freshness and eco-friendly charm, making everyday living healthier, happier, and beautifully connected with nature.
+            </p>
+          </div>
+        </div>
+
+        <!-- Review Card 3 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="review-card">
+            <div class="d-flex align-items-center mb-3">
+              <img src="image/review3.svg" alt="Lii thakur" class="review-avatar rounded-circle me-3">
+              <div>
+                <h5 class="mb-0 Review-card-title">Lii thakur</h5>
+                <div class="star-rating">
+                  <div class="text-warning small">★★★★★</div>
+                </div>
+              </div>
+            </div>
+            <p class="Review-card-desc">
+              Breath Natural completely changed my lifestyle – fresh, eco-friendly, and pure vibes that keep my home healthy and beautiful every day.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- -----------------------------------------  Our Best O2  ----------------------------------------- -->
+
+<section class="section-padding">
+  <div class="container text-center">
+    <div class="selling-hero-title">
+      <h2 >Our Best O2</h2>
+      <div class="selling-hero-decor"></div>
+    </div>
+    <!-- Cards -->
+    <div class="custom-carousel mx-auto">
+
+      <!-- Card 1 -->
+      <div class="card-block active">
+        <img src="image/bastplant1.svg" class="top-image" alt="Plant 1">
+        <div class="card-info text-start">
+          <h5>We Have Small And Best O2 Plants Collection</h5>
+          <p class="mb-3">Eileen is a beautiful, elegant plant with vibrant green foliage that instantly brightens any indoor or outdoor space effortlessly.</p>
+          <p class="mb-5">Its graceful leaves and low-maintenance nature make Eileen perfect for home or office, adding freshness, charm, and calming ambiance everywhere.</p>
+          <div class="d-flex gap-2 justify-content-center justify-content-md-start">
+            <button class="btn custom-btn">Explore</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card-block">
+        <img src="image/bastplant2.svg" class="top-image" alt="Plant 2">
+        <div class="card-info text-start">
+          <h5>We Have Small And Best O2 Plants Collection</h5>
+          <p class="mb-3">Ravenala, the traveler’s palm, showcases striking fan-shaped leaves, creating a dramatic tropical look that instantly enhances any indoor or outdoor space.</p>
+          <p class="mb-5">Its majestic structure and vibrant green foliage make Ravenala a perfect statement plant, adding elegance, freshness, and natural charm everywhere effortlessly.</p>
+          <div class="d-flex gap-2 justify-content-center justify-content-md-start">
+            <button class="btn custom-btn">Explore</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card-block">
+        <img src="image/bastplant3.svg" class="top-image" alt="Plant 3">
+        <div class="card-info text-start">
+          <h5>We Have Small And Best O2 Plants Collection</h5>
+          <p class="mb-3">Monstera is a tropical plant with iconic large, split leaves that bring bold, vibrant greenery to any home or office space.</p>
+          <p class="mb-5">Its easy-care nature and striking appearance make Monstera perfect for indoor décor, adding freshness, elegance, and a calming natural ambiance everywhere.</p>
+          <div class="d-flex gap-2 justify-content-center justify-content-md-start">
+            <button class="btn custom-btn">Explore</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card-block">
+        <img src="image/bastplant4.svg" class="top-image" alt="Plant 4">
+        <div class="card-info text-start">
+          <h5>We Have Small And Best O2 Plants Collection</h5>
+          <p class="mb-3">Striking Foliage features bold, vibrant leaves that instantly draw attention, adding natural beauty and freshness to any indoor or outdoor space.</p>
+          <p class="mb-5">Its lush greenery and unique patterns make Striking Foliage perfect for home décor, creating elegance, charm, and a calming ambiance everywhere.</p>
+          <div class="d-flex gap-2 justify-content-center justify-content-md-start">
+            <button class="btn custom-btn">Explore</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Dots -->
+    <div class="carousel-dots">
+      <button class="active"></button>
+      <button></button>
+      <button></button>
+      <button></button>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- -----------------------------------------  Footer  ----------------------------------------- -->
+<footer class="footer-section">
+  <div class="container">
+
+    <!-- Footer Top Row -->
+    <div class="row">
+
+      <!-- Footer Logo & Description -->
+      <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+        <div class="footer-logo">Planto.</div>
+        <p class="footer-text">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+        <div class="social-icons mt-4">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+        <div class="quick-links">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Types Of Plants</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Newsletter / Update Form -->
+      <div class="col-lg-4 col-md-12">
+        <div class="update-form">
+          <h5>For Every Update.</h5>
+          <div class="input-group">
+            <input type="email" class="form-control-custom" placeholder="Enter Email" aria-label="Enter Email">
+            <button class="btn subscribe-btn" type="button">SUBSCRIBE</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom Row -->
+    <div class="row mt-4">
+      <div class="col-12 text-center copyright-text">
+        Planto. &copy; All Rights Reserved
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
